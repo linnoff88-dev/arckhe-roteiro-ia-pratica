@@ -1,4 +1,4 @@
-﻿# Roteiro IA na prÃ¡tica
+ï»¿# Roteiro IA na prêÂ¡tica
 
 <div align="center">
   <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
@@ -6,54 +6,54 @@
 </div>
 
 
-[![Roteiro IA na prÃ¡tica](guia/assets/banner.jpg)](https://inematds.github.io/roteiro-ia-pratica/guia/)
+[![Roteiro IA na prêÂ¡tica](guia/assets/banner.jpg)](https://inematds.github.io/roteiro-ia-pratica/guia/)
 
-**[PortuguÃªs](README.md) Â· [English](README.en.md) Â· [EspaÃ±ol](README.es.md)**
+**[PortuguêÂªs](README.md) êÂ· [English](README.en.md) êÂ· [EspaêÂ±ol](README.es.md)**
 
-## O que Ã©
+## O que êÂ©
 
-Este Ã© um kit de estudo e prÃ¡tica sobre inteligÃªncia artificial para quem quer entender o assunto e aplicar uma primeira melhoria no trabalho. Ele reÃºne uma anÃ¡lise de vÃ­deo, um glossÃ¡rio e modelos de diagnÃ³stico, pedido e avaliaÃ§Ã£o. VocÃª comeÃ§a por uma tarefa real e confere o resultado antes de automatizar. Para usar os documentos, basta ler e copiar; o avaliador opcional roda com Python, sem serviÃ§os externos.
+Este êÂ© um kit de estudo e prêÂ¡tica sobre inteligêÂªncia artificial para quem quer entender o assunto e aplicar uma primeira melhoria no trabalho. Ele reêÂºne uma anêÂ¡lise de vêÂ­deo, um glossêÂ¡rio e modelos de diagnêÂ³stico, pedido e avaliaêÂ§êÂ£o. VocêÂª comeêÂ§a por uma tarefa real e confere o resultado antes de automatizar. Para usar os documentos, basta ler e copiar; o avaliador opcional roda com Python, sem serviêÂ§os externos.
 
 ## Guia de uso
 
-[Guia em portuguÃªs](https://inematds.github.io/roteiro-ia-pratica/guia/).
+[Guia em portuguêÂªs](https://inematds.github.io/roteiro-ia-pratica/guia/).
 
-ðŸŽ¬ VÃ­deo: https://www.youtube.com/watch?v=dp_MP4qWVZI
+ê°Å¸Å½Â¬ VêÂ­deo: https://www.youtube.com/watch?v=dp_MP4qWVZI
 
 ## Conhecimento e recursos
 
-- [AnÃ¡lise crÃ­tica e aproveitamentos](conhecimento/analise.md)
-- [GlossÃ¡rio](conhecimento/glossario.md)
-- [Fontes e capÃ­tulos](fontes/README.md)
-- [DiagnÃ³stico de processo](recursos/diagnostico-de-processo.md)
+- [AnêÂ¡lise crêÂ­tica e aproveitamentos](conhecimento/analise.md)
+- [GlossêÂ¡rio](conhecimento/glossario.md)
+- [Fontes e capêÂ­tulos](fontes/README.md)
+- [DiagnêÂ³stico de processo](recursos/diagnostico-de-processo.md)
 - [Modelo de prompt](recursos/prompt-de-trabalho.md)
 - [Piloto de sete dias](recursos/piloto-sete-dias.md)
 - [Brief de piloto](recursos/brief-de-piloto.md)
-- [Planilha de avaliaÃ§Ã£o](recursos/avaliacao.csv)
+- [Planilha de avaliaêÂ§êÂ£o](recursos/avaliacao.csv)
 - [Checklist de qualidade](recursos/checklist-de-qualidade.md)
 
-## AvaliaÃ§Ã£o local opcional
+## AvaliaêÂ§êÂ£o local opcional
 
-Python 3, apenas biblioteca padrÃ£o. Preencha a planilha antes de calcular:
+Python 3, apenas biblioteca padrêÂ£o. Preencha a planilha antes de calcular:
 
 ```bash
 python3 scripts/avaliar.py recursos/avaliacao.csv
 python3 -m unittest discover -s tests -v
 ```
 
-O cÃ¡lculo inclui revisÃ£o e correÃ§Ã£o; casos incompletos ficam pendentes. NÃ£o hÃ¡ chamadas de modelos nem serviÃ§os externos.
+O cêÂ¡lculo inclui revisêÂ£o e correêÂ§êÂ£o; casos incompletos ficam pendentes. NêÂ£o hêÂ¡ chamadas de modelos nem serviêÂ§os externos.
 
 ## Origem e limites
 
-AnÃ¡lise de um vÃ­deo de referÃªncia sobre como estudar e aplicar IA. Os recursos de prÃ¡tica sÃ£o autorais e estÃ£o identificados como complementos. NÃ£o reproduzimos a transcriÃ§Ã£o integral nem prometemos resultado financeiro.
+AnêÂ¡lise de um vêÂ­deo de referêÂªncia sobre como estudar e aplicar IA. Os recursos de prêÂ¡tica sêÂ£o autorais e estêÂ£o identificados como complementos. NêÂ£o reproduzimos a transcriêÂ§êÂ£o integral nem prometemos resultado financeiro.
 
-O guia tem versÃµes PT/EN/ES. Os documentos aprofundados e os recursos estÃ£o em portuguÃªs.
+O guia tem versêÂµes PT/EN/ES. Os documentos aprofundados e os recursos estêÂ£o em portuguêÂªs.
 
-## ProduÃ§Ã£o de vÃ­deos
+## ProduêÂ§êÂ£o de vêÂ­deos
 
-Roteiros e estado em [roteiros](roteiros/) e [tasks/current.md](tasks/current.md). ProduÃ§Ã£o audiovisual e publicaÃ§Ãµes pendentes nÃ£o devem ser apresentadas como concluÃ­das.
+Roteiros e estado em [roteiros](roteiros/) e [tasks/current.md](tasks/current.md). ProduêÂ§êÂ£o audiovisual e publicaêÂ§êÂµes pendentes nêÂ£o devem ser apresentadas como concluêÂ­das.
 
-- [CatÃ¡logo de recursos citados e complementares](recursos/catalogo-de-estudo.md)
+- [CatêÂ¡logo de recursos citados e complementares](recursos/catalogo-de-estudo.md)
 
 ---
 

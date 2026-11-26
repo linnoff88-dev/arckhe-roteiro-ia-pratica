@@ -1,10 +1,10 @@
 slug: ia-metodo-pratica
 tema: 'IA na prática: pare de colecionar ferramentas'
 plano:
-  pessoa: público geral que testa IA mas não consegue aplicá-la ao trabalho
+  pessoa: público geral que testa IA mas nêo consegue aplicá-la ao trabalho
   quer: transformar uma tarefa repetitiva em uma melhoria verificável
-  gancho: 'provocação hipotética: você pode testar vinte ferramentas e não resolver
-    uma tarefa; vinte é exemplo retórico, não estatística'
+  gancho: 'provocaçêo hipotética: você pode testar vinte ferramentas e nêo resolver
+    uma tarefa; vinte é exemplo retórico, nêo estatística'
   nota: 8
   destino: https://inematds.github.io/roteiro-ia-pratica/guia/
 marca: INEMA · IA NA PRÁTICA
@@ -40,12 +40,12 @@ partes:
   fala: Imagine terminar uma tarefa com menos esforço e saber conferir o resultado.
   imagem: mesa organizada com uma lista marcada, luz neutra e acento amarelo
 - etapa: facilidade
-  fala: Comece pequeno, com uma atividade que você já conhece. Não precisa programar.
-  imagem: mão escolhendo uma única ficha numa mesa de trabalho simples, luz neutra
+  fala: Comece pequeno, com uma atividade que você já conhece. Nêo precisa programar.
+  imagem: mêo escolhendo uma única ficha numa mesa de trabalho simples, luz neutra
 - etapa: descoberta
-  fala: 'São três passos: escolher a tarefa, testar um pedido claro e conferir o que
+  fala: 'Sêo três passos: escolher a tarefa, testar um pedido claro e conferir o que
     saiu.'
-  imagem: 'três objetos sobre mesa escura: uma ficha, um balão de conversa em acrílico
+  imagem: 'três objetos sobre mesa escura: uma ficha, um balêo de conversa em acrílico
     e uma lupa com detalhe amarelo'
   painel:
     k: 3 PASSOS
@@ -58,8 +58,8 @@ partes:
     - - conferir
       - ✅ conferir o resultado
 - etapa: beneficio
-  fala: Meça também o tempo de revisão. Só automatize depois de comprovar que ajuda.
-  imagem: cronômetro e checklist com marca de aprovação, fundo escuro e luz neutra
+  fala: Meça também o tempo de revisêo. Só automatize depois de comprovar que ajuda.
+  imagem: cronômetro e checklist com marca de aprovaçêo, fundo escuro e luz neutra
 - etapa: comentario
   fala: Tá tudo no inema ponto club. Ou me pede o link aqui nos comentários.
   print:
@@ -73,10 +73,10 @@ cores:
   errada: '#ff2a1f'
   refazer: '#ff2a1f'
   conferir: '#FACC15'
-  revisão: '#FACC15'
+  revisêo: '#FACC15'
 publicar:
   fila: lives11
-  titulo: 'Testou 20 ferramentas de IA e não resolveu uma tarefa? #shorts'
+  titulo: 'Testou 20 ferramentas de IA e nêo resolveu uma tarefa? #shorts'
   contexto: 'Reel educativo autoral do INEMA. Vinte ferramentas é exemplo hipotético,
-    não estatística. Três passos: tarefa, pedido claro e verificação. Recursos abertos
+    nêo estatística. Três passos: tarefa, pedido claro e verificaçêo. Recursos abertos
     no inema.club. Destino solicitado: lives11.'

@@ -371,7 +371,7 @@
        }
       },
       {
-       "at": "não precisa construir",
+       "at": "nêo precisa construir",
        "foco": [
         "ene",
         "dc",
@@ -379,7 +379,7 @@
        ],
        "nota": {
         "no": "dc",
-        "texto": "infraestrutura: você **não** precisa construir",
+        "texto": "infraestrutura: você **nêo** precisa construir",
         "lado": "cima"
        }
       },
@@ -427,16 +427,16 @@
        "id": "notas",
        "label": "NOTAS",
        "icon": "doc",
-       "sub": "da reunião",
+       "sub": "da reuniêo",
        "x": 0.12,
        "y": 0.5,
-       "at": "notas de reunião"
+       "at": "notas de reuniêo"
       },
       {
        "id": "tab",
        "label": "TABELA",
        "icon": "list",
-       "sub": "decisão · dono · prazo",
+       "sub": "decisêo · dono · prazo",
        "x": 0.88,
        "y": 0.5,
        "at": "em decisões"
@@ -534,11 +534,11 @@
        }
       },
       {
-       "at": "não foi informado",
+       "at": "nêo foi informado",
        "pacote": {
         "de": "ia",
         "para": "tab",
-        "texto": "prazo: não informado"
+        "texto": "prazo: nêo informado"
        },
        "estado": {
         "tab": "ok"
@@ -694,7 +694,7 @@
        ],
        "nota": {
         "no": "ped",
-        "texto": "faltou? **marque**, não invente",
+        "texto": "faltou? **marque**, nêo invente",
         "lado": "baixo"
        }
       },
@@ -718,7 +718,7 @@
        },
        "nota": {
         "no": "res",
-        "texto": "a **revisão** continua",
+        "texto": "a **revisêo** continua",
         "lado": "baixo"
        }
       }
@@ -848,7 +848,7 @@
        },
        "nota": {
         "no": "conv",
-        "texto": "a **menor** solução que resolve",
+        "texto": "a **menor** soluçêo que resolve",
         "lado": "cima"
        }
       }
@@ -927,7 +927,7 @@
        "foco": "ger",
        "nota": {
         "no": "ger",
-        "texto": "não conte **só** isto",
+        "texto": "nêo conte **só** isto",
         "lado": "cima"
        }
       },
@@ -967,7 +967,7 @@
        },
        "nota": {
         "no": "cor",
-        "texto": "a correção **come** o ganho",
+        "texto": "a correçêo **come** o ganho",
         "lado": "cima"
        }
       },
@@ -980,14 +980,14 @@
        }
       },
       {
-       "at": "não compensa",
+       "at": "nêo compensa",
        "foco": "ger",
        "estado": {
         "ger": "ok"
        },
        "nota": {
         "no": "ger",
-        "texto": "não compensar também é **resultado**",
+        "texto": "nêo compensar também é **resultado**",
         "lado": "cima"
        }
       }
@@ -1143,7 +1143,7 @@
        },
        "nota": {
         "no": "prom",
-        "texto": "previsão ≠ **renda garantida**",
+        "texto": "previsêo ≠ **renda garantida**",
         "lado": "baixo"
        }
       }
@@ -1171,7 +1171,7 @@
        "at": "ficha de diagnóstico"
       },
       {
-       "text": "Planilha de avaliação",
+       "text": "Planilha de avaliaçêo",
        "at": "planilha"
       }
      ],
@@ -1185,7 +1185,7 @@
     },
     {
      "type": "statement",
-     "at": "Não para",
+     "at": "Nêo para",
      "text": "~~Especialista em uma semana~~",
      "then": {
       "text": "++Um teste que você consegue conferir++",

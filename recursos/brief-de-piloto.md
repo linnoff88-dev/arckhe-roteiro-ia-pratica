@@ -6,7 +6,7 @@ Documento autoral. Use para alinhar uma experiência com sua equipe ou cliente, 
 
 **Pessoa responsável e usuário final:**
 
-**Situação atual e evidência:**
+**Situaçêo atual e evidência:**
 
 **Hipótese:** “Se usarmos IA para [...], esperamos reduzir [...] sem piorar [...].”
 
@@ -14,13 +14,13 @@ Documento autoral. Use para alinhar uma experiência com sua equipe ou cliente, 
 
 **Fora do escopo:**
 
-**Amostra de avaliação:** escolha casos típicos, incompletos e ambíguos antes de testar.
+**Amostra de avaliaçêo:** escolha casos típicos, incompletos e ambíguos antes de testar.
 
-**Critérios:** precisão, completude, formato, tempo de revisão e custo total.
+**Critérios:** precisêo, completude, formato, tempo de revisêo e custo total.
 
-**Aprovação humana:** quem decide se a saída pode ser usada?
+**Aprovaçêo humana:** quem decide se a saída pode ser usada?
 
-**Prazo e condição de parada:**
+**Prazo e condiçêo de parada:**
 
 **Resultado observado:** aprovado / ajustar / abandonar, com evidências.
 

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Resume um piloto local; não chama serviços nem modelos."""
+"""Resume um piloto local; nêo chama serviços nem modelos."""
 import argparse
 import csv
 import json
@@ -44,7 +44,7 @@ def avaliar(arquivo):
         'tempo_economizado_min': manual - assistido,
         'reducao_percentual': round(100 * (manual - assistido) / manual, 2) if manual else None,
         'casos_aprovados_em_todos_criterios': sum(all(r[k] == 1 for k in CRITERIOS) for r in completos),
-        'nota': 'Só casos completos entram no cálculo. Economia negativa indica aumento do tempo. Não extrapole uma amostra pequena.'
+        'nota': 'Só casos completos entram no cálculo. Economia negativa indica aumento do tempo. Nêo extrapole uma amostra pequena.'
     }
 
 
