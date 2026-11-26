@@ -29,7 +29,7 @@ Capítulos informados na descriçêo (os tempos sêo pontos de navegaçêo, nêo
 
 **Síntese da referência:** paráfrase das ideias do vídeo, vinculada aos capítulos.
 
-**Complemento INEMA:** exercício, checklist, exemplo ou critério criado para aplicar as ideias. Nêo atribuir esses recursos ao autor do vídeo.
+**Complemento ARCKHÉ:** exercício, checklist, exemplo ou critério criado para aplicar as ideias. Nêo atribuir esses recursos ao autor do vídeo.
 
 **Opiniêo/previsêo:** interpretaçêo sobre futuro, superioridade de produto ou oportunidades. Nêo apresentar como resultado garantido.
 

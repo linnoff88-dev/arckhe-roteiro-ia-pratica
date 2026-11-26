@@ -1,6 +1,6 @@
 # AI in practice: a roadmap
 
-[![AI in Practice Roadmap](guia/assets/banner-en.jpg)](https://inematds.github.io/roteiro-ia-pratica/guia/en/)
+[![AI in Practice Roadmap](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/en/)
 
 **[Português](README.md) · [English](README.en.md) · [Español](README.es.md)**
 
@@ -10,7 +10,7 @@ This artificial intelligence study and practice kit is for anyone who wants to u
 
 ## User guide
 
-[English guide](https://inematds.github.io/roteiro-ia-pratica/guia/en/).
+[English guide](https://linnoff88-dev.github.io/arckhe-/guia/en/).
 
 🎬 Video: https://www.youtube.com/watch?v=dp_MP4qWVZI
 

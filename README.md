@@ -6,7 +6,7 @@
 </div>
 
 
-[![Roteiro IA na prêÂ¡tica](guia/assets/banner.jpg)](https://inematds.github.io/roteiro-ia-pratica/guia/)
+[![Roteiro IA na prêÂ¡tica](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/)
 
 **[PortuguêÂªs](README.md) êÂ· [English](README.en.md) êÂ· [EspaêÂ±ol](README.es.md)**
 
@@ -16,7 +16,7 @@ Este êÂ© um kit de estudo e prêÂ¡tica sobre inteligêÂªncia artifi
 
 ## Guia de uso
 
-[Guia em portuguêÂªs](https://inematds.github.io/roteiro-ia-pratica/guia/).
+[Guia em portuguêÂªs](https://linnoff88-dev.github.io/arckhe-/guia/).
 
 ê°Å¸Å½Â¬ VêÂ­deo: https://www.youtube.com/watch?v=dp_MP4qWVZI
 

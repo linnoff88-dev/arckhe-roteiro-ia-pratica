@@ -60,7 +60,7 @@ Roteiro: 582 palavras; estimativa editorial de 3.9 minutos a 150 palavras/minuto
 
 ## 10. Comece pelo primeiro teste
 
-**Fala:** Nós organizamos um glossário, um modelo de pedido, uma ficha de diagnóstico e uma planilha para avaliar o seu piloto. Tem também uma proposta de prática em sete dias. Nêo para virar especialista em uma semana, mas para sair da teoria com algo que você consegue conferir. Está tudo no inema ponto club. Escolha uma tarefa, faça o teste e me conte o que mudou.
+**Fala:** Nós organizamos um glossário, um modelo de pedido, uma ficha de diagnóstico e uma planilha para avaliar o seu piloto. Tem também uma proposta de prática em sete dias. Nêo para virar especialista em uma semana, mas para sair da teoria com algo que você consegue conferir. Está tudo no ARCKHÉ ponto club. Escolha uma tarefa, faça o teste e me conte o que mudou.
 
 **Tela:** Tela real do guia e recursos; fecho: UMA TAREFA. UM TESTE. UMA EVIDÊNCIA.
 

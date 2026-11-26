@@ -39,7 +39,7 @@ Use este índice para estudar por objetivo. “Identificado” significa citado 
 | How I Would Start AI Consulting in 2026 / What I’d Learn Instead of AI Automation in 2027 | Autor do vídeo de referência | Perspectiva do autor sobre serviços | Títulos identificados; nêo assistidos nesta análise |
 | [Do Things that Don’t Scale](https://paulgraham.com/ds.html) | Paul Graham | Entender usuários antes de escalar | Fonte original localizada |
 | [Requests for Startups](https://www.ycombinator.com/rfs) | Y Combinator | Ideias de problemas para investigar | Página oficial consultada; nêo equivale a demanda contratada |
-| [Building Effective Agents](https://www.anthropic.com/engineering/building-effective-agents) | Anthropic | Distinguir agentes de fluxos e escolher complexidade | Complemento INEMA; página primária consultada |
+| [Building Effective Agents](https://www.anthropic.com/engineering/building-effective-agents) | Anthropic | Distinguir agentes de fluxos e escolher complexidade | Complemento ARCKHÉ; página primária consultada |
 
 ## Percurso sugerido
 

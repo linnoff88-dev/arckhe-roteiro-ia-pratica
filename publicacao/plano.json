@@ -1,9 +1,9 @@
 {
   "projeto": "roteiro-ia-pratica",
-  "repo": "https://github.com/inematds/roteiro-ia-pratica",
-  "guia": "https://inematds.github.io/roteiro-ia-pratica/guia/",
+  "repo": "https://github.com/linnoff88-dev/roteiro-ia-pratica",
+  "guia": "https://linnoff88-dev.github.io/arckhe-/guia/",
   "telegram": {
-    "grupo": "INEMA.AI",
+    "grupo": "ARCKHÉ.AI",
     "titulo": "IA na prática - Da ferramenta ao primeiro resultado",
     "texto_local": "/home/nmaldaner/projetos/output/posts-telegram/2026-10-19-roteiro-ia-pratica.md",
     "estado": "rascunho, aguardando capa"

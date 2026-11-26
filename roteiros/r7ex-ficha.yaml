@@ -6,8 +6,8 @@ plano:
   gancho: 'provocaçêo hipotética: você pode testar vinte ferramentas e nêo resolver
     uma tarefa; vinte é exemplo retórico, nêo estatística'
   nota: 8
-  destino: https://inematds.github.io/roteiro-ia-pratica/guia/
-marca: INEMA · IA NA PRÁTICA
+  destino: https://linnoff88-dev.github.io/arckhe-/guia/
+marca: ARCKHÉ · IA NA PRÁTICA
 selo: COMECE AQUI
 fonte: <b>IA na prática</b> · roteiro educativo · vinte ferramentas é exemplo hipotético
 abertura:
@@ -61,9 +61,9 @@ partes:
   fala: Meça também o tempo de revisêo. Só automatize depois de comprovar que ajuda.
   imagem: cronômetro e checklist com marca de aprovaçêo, fundo escuro e luz neutra
 - etapa: comentario
-  fala: Tá tudo no inema ponto club. Ou me pede o link aqui nos comentários.
+  fala: Tá tudo no ARCKHÉ ponto club. Ou me pede o link aqui nos comentários.
   print:
-    url: https://inematds.github.io/roteiro-ia-pratica/guia/
+    url: https://linnoff88-dev.github.io/arckhe-/guia/
     selo: Guia IA na prática
 cta:
   a: QUAL TAREFA VOCÊ QUER RESOLVER? 👇
@@ -77,6 +77,6 @@ cores:
 publicar:
   fila: lives11
   titulo: 'Testou 20 ferramentas de IA e nêo resolveu uma tarefa? #shorts'
-  contexto: 'Reel educativo autoral do INEMA. Vinte ferramentas é exemplo hipotético,
+  contexto: 'Reel educativo autoral do ARCKHÉ. Vinte ferramentas é exemplo hipotético,
     nêo estatística. Três passos: tarefa, pedido claro e verificaçêo. Recursos abertos
-    no inema.club. Destino solicitado: lives11.'
+    no ARCKHÉ AI. Destino solicitado: lives11.'

@@ -7,4 +7,4 @@
 - [x] Download, render v2 com diagramas e QA explicativo (16:9 + 9:16), 21/10
 - [ ] Avatar, render e QA r7ex
 - [ ] Player/release e catálogo de vídeos no portal
-- [x] YouTube lives3 (16:9 + 9:16), MP4s no v3 e INEMA.DEV, 21/10 (canal trocado de lives11 para lives3 a pedido do Nei)
+- [x] YouTube lives3 (16:9 + 9:16), MP4s no v3 e ARCKHÉ.DEV, 21/10 (canal trocado de lives11 para lives3 a pedido do Nei)

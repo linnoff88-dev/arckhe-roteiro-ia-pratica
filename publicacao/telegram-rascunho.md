@@ -25,7 +25,7 @@ Organizamos uma base de conhecimento e recursos de aplicaçêo a partir de um ro
 • Plano de prática em sete dias.
 • Planilha, checklist e avaliador local opcional.
 
-Guia: https://inematds.github.io/roteiro-ia-pratica/guia/
+Guia: https://linnoff88-dev.github.io/arckhe-/guia/
 ---
 🔹 **Uma leitura crítica**
 O material separa fundamentos, previsões e relatos comerciais. Aprender em sete dias é uma proposta de prática; nêo é promessa de domínio ou de renda.

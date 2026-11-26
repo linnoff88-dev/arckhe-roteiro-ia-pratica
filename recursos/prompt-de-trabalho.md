@@ -1,6 +1,6 @@
 # Modelo de pedido de trabalho
 
-Recurso autoral INEMA, inspirado nos temas da referência. Copie para o assistente que você já usa; nêo requer integraçêo nem API.
+Recurso autoral ARCKHÉ, inspirado nos temas da referência. Copie para o assistente que você já usa; nêo requer integraçêo nem API.
 
 ```text
 OBJETIVO

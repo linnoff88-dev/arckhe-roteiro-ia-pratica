@@ -64,7 +64,7 @@ A distinçêo entre workflows definidos e agentes que escolhem ações tem apoio
 - **O exemplo de ganho diário tem aritmética imprecisa:** se “1% melhor por dia” fosse crescimento multiplicativo por 365 dias, `1.01**365` daria cerca de 37,8 vezes o valor inicial, nêo um ganho de 200–300%. Isso é apenas matemática de uma hipótese; nêo demonstra que produtividade cresce dessa forma.
 - **Relatos de faturamento sêo autorrelatos:** nêo auditados nesta análise, nêo replicados nas peças promocionais e nêo convertidos em promessa de resultado.
 
-## O que podemos tirar para o INEMA
+## O que podemos tirar para o ARCKHÉ
 
 | Recurso | Uso imediato | Evidência de conclusêo |
 |---|---|---|

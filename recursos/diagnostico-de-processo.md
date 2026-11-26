@@ -1,6 +1,6 @@
 # Escolha uma tarefa antes da ferramenta
 
-Recurso autoral INEMA. Preencha uma ficha por processo.
+Recurso autoral ARCKHÉ. Preencha uma ficha por processo.
 
 - Nome da tarefa:
 - Quem recebe o resultado:

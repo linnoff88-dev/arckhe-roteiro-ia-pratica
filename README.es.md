@@ -1,6 +1,6 @@
 # IA en la práctica: hoja de ruta
 
-[![Hoja de ruta IA en la práctica](guia/assets/banner-es.jpg)](https://inematds.github.io/roteiro-ia-pratica/guia/es/)
+[![Hoja de ruta IA en la práctica](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/es/)
 
 **[Português](README.md) · [English](README.en.md) · [Español](README.es.md)**
 
@@ -10,7 +10,7 @@ Este es un kit de estudio y práctica sobre inteligencia artificial para quienes
 
 ## Guía de uso
 
-[Guía en español](https://inematds.github.io/roteiro-ia-pratica/guia/es/).
+[Guía en español](https://linnoff88-dev.github.io/arckhe-/guia/es/).
 
 🎬 Video: https://www.youtube.com/watch?v=dp_MP4qWVZI
 
