@@ -6,7 +6,7 @@ plano:
   gancho: 'provocaçêo hipotética: você pode testar vinte ferramentas e nêo resolver
     uma tarefa; vinte é exemplo retórico, nêo estatística'
   nota: 8
-  destino: https://linnoff88-dev.github.io/arckhe-/guia/
+  destino: https://linnoff88-dev.github.io/arckhe-roteiro-ia-pratica/guia/
 marca: ARCKHÉ · IA NA PRÁTICA
 selo: COMECE AQUI
 fonte: <b>IA na prática</b> · roteiro educativo · vinte ferramentas é exemplo hipotético
@@ -63,7 +63,7 @@ partes:
 - etapa: comentario
   fala: Tá tudo no ARCKHÉ ponto club. Ou me pede o link aqui nos comentários.
   print:
-    url: https://linnoff88-dev.github.io/arckhe-/guia/
+    url: https://linnoff88-dev.github.io/arckhe-roteiro-ia-pratica/guia/
     selo: Guia IA na prática
 cta:
   a: QUAL TAREFA VOCÊ QUER RESOLVER? 👇

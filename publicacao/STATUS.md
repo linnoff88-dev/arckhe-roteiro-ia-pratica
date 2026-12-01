@@ -1,7 +1,7 @@
 # Publicaçêo
 
-- Repo: https://github.com/linnoff88-dev/roteiro-ia-pratica
-- Guia: https://linnoff88-dev.github.io/arckhe-/guia/ (PT/EN/ES)
+- Repo: https://github.com/linnoff88-dev/arckhe-roteiro-ia-pratica
+- Guia: https://linnoff88-dev.github.io/arckhe-roteiro-ia-pratica/guia/ (PT/EN/ES)
 - Telegram: https://t.me/c/2238677701/6105 — MENU 6120, leitura confirmada
 - Portal: commit 3730e97 enviado ao main de NeiMaldaner/portal
 - Busca: 4338dac enviado ao main de linnoff88-dev/ARCKHÉbuscas

@@ -1,63 +1,50 @@
-ï»¿# Roteiro IA na prêÂ¡tica
+# Roteiro IA na prática
 
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
+[![Roteiro IA na prática](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-roteiro-ia-pratica/guia/)
 
+**[Português](README.md) · [English](README.en.md) · [Español](README.es.md)**
 
-[![Roteiro IA na prêÂ¡tica](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/)
+## O que é
 
-**[PortuguêÂªs](README.md) êÂ· [English](README.en.md) êÂ· [EspaêÂ±ol](README.es.md)**
-
-## O que êÂ©
-
-Este êÂ© um kit de estudo e prêÂ¡tica sobre inteligêÂªncia artificial para quem quer entender o assunto e aplicar uma primeira melhoria no trabalho. Ele reêÂºne uma anêÂ¡lise de vêÂ­deo, um glossêÂ¡rio e modelos de diagnêÂ³stico, pedido e avaliaêÂ§êÂ£o. VocêÂª comeêÂ§a por uma tarefa real e confere o resultado antes de automatizar. Para usar os documentos, basta ler e copiar; o avaliador opcional roda com Python, sem serviêÂ§os externos.
+Este é um kit de estudo e prática sobre inteligência artificial para quem quer entender o assunto e aplicar uma primeira melhoria no trabalho. Ele reúne uma análise de vídeo, um glossário e modelos de diagnóstico, pedido e avaliação. Você começa por uma tarefa real e confere o resultado antes de automatizar. Para usar os documentos, basta ler e copiar; o avaliador opcional roda com Python, sem serviços externos.
 
 ## Guia de uso
 
-[Guia em portuguêÂªs](https://linnoff88-dev.github.io/arckhe-/guia/).
+[Guia em português](https://linnoff88-dev.github.io/arckhe-roteiro-ia-pratica/guia/).
 
-ê°Å¸Å½Â¬ VêÂ­deo: https://www.youtube.com/watch?v=dp_MP4qWVZI
+🎬 Vídeo: https://www.youtube.com/watch?v=dp_MP4qWVZI
 
 ## Conhecimento e recursos
 
-- [AnêÂ¡lise crêÂ­tica e aproveitamentos](conhecimento/analise.md)
-- [GlossêÂ¡rio](conhecimento/glossario.md)
-- [Fontes e capêÂ­tulos](fontes/README.md)
-- [DiagnêÂ³stico de processo](recursos/diagnostico-de-processo.md)
+- [Análise crítica e aproveitamentos](conhecimento/analise.md)
+- [Glossário](conhecimento/glossario.md)
+- [Fontes e capítulos](fontes/README.md)
+- [Diagnóstico de processo](recursos/diagnostico-de-processo.md)
 - [Modelo de prompt](recursos/prompt-de-trabalho.md)
 - [Piloto de sete dias](recursos/piloto-sete-dias.md)
 - [Brief de piloto](recursos/brief-de-piloto.md)
-- [Planilha de avaliaêÂ§êÂ£o](recursos/avaliacao.csv)
+- [Planilha de avaliação](recursos/avaliacao.csv)
 - [Checklist de qualidade](recursos/checklist-de-qualidade.md)
 
-## AvaliaêÂ§êÂ£o local opcional
+## Avaliação local opcional
 
-Python 3, apenas biblioteca padrêÂ£o. Preencha a planilha antes de calcular:
+Python 3, apenas biblioteca padrão. Preencha a planilha antes de calcular:
 
 ```bash
 python3 scripts/avaliar.py recursos/avaliacao.csv
 python3 -m unittest discover -s tests -v
 ```
 
-O cêÂ¡lculo inclui revisêÂ£o e correêÂ§êÂ£o; casos incompletos ficam pendentes. NêÂ£o hêÂ¡ chamadas de modelos nem serviêÂ§os externos.
+O cálculo inclui revisão e correção; casos incompletos ficam pendentes. Não há chamadas de modelos nem serviços externos.
 
 ## Origem e limites
 
-AnêÂ¡lise de um vêÂ­deo de referêÂªncia sobre como estudar e aplicar IA. Os recursos de prêÂ¡tica sêÂ£o autorais e estêÂ£o identificados como complementos. NêÂ£o reproduzimos a transcriêÂ§êÂ£o integral nem prometemos resultado financeiro.
+Análise de um vídeo de referência sobre como estudar e aplicar IA. Os recursos de prática são autorais e estão identificados como complementos. Não reproduzimos a transcrição integral nem prometemos resultado financeiro.
 
-O guia tem versêÂµes PT/EN/ES. Os documentos aprofundados e os recursos estêÂ£o em portuguêÂªs.
+O guia tem versões PT/EN/ES. Os documentos aprofundados e os recursos estão em português.
 
-## ProduêÂ§êÂ£o de vêÂ­deos
+## Produção de vídeos
 
-Roteiros e estado em [roteiros](roteiros/) e [tasks/current.md](tasks/current.md). ProduêÂ§êÂ£o audiovisual e publicaêÂ§êÂµes pendentes nêÂ£o devem ser apresentadas como concluêÂ­das.
+Roteiros e estado em [roteiros](roteiros/) e [tasks/current.md](tasks/current.md). Produção audiovisual e publicações pendentes não devem ser apresentadas como concluídas.
 
-- [CatêÂ¡logo de recursos citados e complementares](recursos/catalogo-de-estudo.md)
-
----
-
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
+- [Catálogo de recursos citados e complementares](recursos/catalogo-de-estudo.md)

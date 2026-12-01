@@ -2,25 +2,26 @@
 
 <html lang="en">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AI in practice — Understand, experiment and evaluate</title>
 <meta name="description" content="An AI knowledge base with a glossary, analysis and resources to plan and evaluate your first pilot.">
-<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-/guia/">
-<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-/guia/en/">
-<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-/guia/es/">
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-roteiro-ia-pratica/guia/">
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-roteiro-ia-pratica/guia/en/">
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-roteiro-ia-pratica/guia/es/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730;
-    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#E2A23B; --amb2:#f0c070; --sky:#38bdf8; --pro:#cbd5e1;
+    --bg:#0a0a14; --bg2:#14141f; --card:#1a1a2e; --line:#26263a;
+    --txt:#e8e6e0; --mut:#9a97a8; --amb:#6C67BD; --amb2:#aa85b1; --sky:#697B93; --pro:#cbd5e1;
     color-scheme:dark;
   }
   body.light{
-    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea;
-    --txt:#1a1a22; --mut:#5b5b68; --amb:#b9791d; --amb2:#a16207; --sky:#0369a1; --pro:#b45309;
+    --bg:#0a0a14; --bg2:#14141f; --card:#ffffff; --line:#e1e3ea;
+    --txt:#1a1a22; --mut:#5b5b68; --amb:#6C67BD; --amb2:#6C67BD; --sky:#697B93; --pro:#b45309;
     color-scheme:light;
   }
   body.light .hero .glow{opacity:.5}
@@ -51,7 +52,7 @@
   .lang a{color:var(--mut);padding:.2em .45em;border-radius:6px} .lang a.on{color:var(--amb);background:rgba(226,162,59,.12)}
   .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}
   .tgl:hover{border-color:var(--amb)}
-  .btn{display:inline-block;background:var(--amb);color:#1a1206;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
+  .btn{display:inline-block;background:var(--amb);color:#0a0a14;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
   .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
   @media(max-width:760px){nav .links a.sec{display:none}}
   @media(max-width:520px){nav .wrap{gap:8px;padding:8px 14px;height:auto;flex-wrap:wrap} nav .links{gap:8px;margin-left:0;width:100%;justify-content:space-between} nav .btn{padding:.45em .7em;font-size:.82rem} .tgl{width:34px;height:34px}}
@@ -85,7 +86,7 @@
   .step{display:grid;grid-template-columns:46px minmax(0,1fr);gap:16px;margin-bottom:26px}
   .step>div,.card{min-width:0}
   p code,li code,td code{overflow-wrap:anywhere}
-  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#1a1206;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
+  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#0a0a14;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
   .step h3{font-size:1.12rem;margin-bottom:.3em}
   .step p{color:var(--mut);margin:.2em 0 .7em}
   .ex{display:grid;grid-template-columns:1fr 1fr;gap:18px}
@@ -120,7 +121,7 @@
     <a class="sec" href="#roadmap">Roadmap</a>
     <span class="lang"><a href="../">PT</a><a class="on" href="./">EN</a><a href="../es/">ES</a></span> 
     <button class="tgl" id="themeToggle" aria-label="Toggle theme" title="Toggle theme">🌙</button>
-    <a class="btn" href="https://github.com/linnoff88-dev/roteiro-ia-pratica" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn" href="https://github.com/linnoff88-dev/arckhe-roteiro-ia-pratica" target="_blank" rel="noopener">GitHub</a>
   </div>
 </div></nav>
 
@@ -128,18 +129,18 @@
 <span class="chip">Knowledge base · open resources</span>
 <h1>Understand AI.<br>Put it into <span class="amb">practice.</span></h1>
 <p class="lead">Move beyond collecting tools and turn a real task into a pilot you can evaluate.</p>
-<div class="cta"><a class="btn" href="#guia">Start my pilot</a><a class="btn ghost" href="https://github.com/linnoff88-dev/roteiro-ia-pratica">Browse resources</a></div>
-</div><figure><img src="../assets/banner-en.jpg" alt="AI IN PRACTICE" width="1536" height="864"></figure></div></header>
+<div class="cta"><a class="btn" href="#guia">Start my pilot</a><a class="btn ghost" href="https://github.com/linnoff88-dev/arckhe-roteiro-ia-pratica">Browse resources</a></div>
+</div><figure><img src="../assets/../capa/capa.png" alt="AI IN PRACTICE" width="1536" height="864"></figure></div></header>
 <section class="resumo" id="resumo"><div class="wrap"><span class="chip">Overview</span><p>This artificial intelligence study and practice kit is for anyone who wants to understand the subject and make a first improvement at work. It brings together a video analysis, a glossary, and templates for assessing a process, writing a prompt and evaluating results. Start with a real task and check the outcome before automating it. To use the documents, simply read and copy them; the optional evaluation tool runs in Python without external services.</p></div></section>
 
 <section id="video"><div class="wrap">
   <span class="chip">Video</span>
   <h2>Watch the explainer</h2>
   <p class="sub">The project explained in a few minutes.</p>
-  <div style="position:relative;padding-top:56.25%;border-radius:16px;overflow:hidden;border:1px solid var(--line,#272730)"><iframe src="https://www.youtube.com/embed/dp_MP4qWVZI" title="Watch the explainer" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allowfullscreen></iframe></div>
+  <div style="position:relative;padding-top:56.25%;border-radius:16px;overflow:hidden;border:1px solid var(--line,#26263a)"><iframe src="https://www.youtube.com/embed/dp_MP4qWVZI" title="Watch the explainer" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allowfullscreen></iframe></div>
 </div></section>
 
-<section id="oque"><div class="wrap"><figure style="margin:0 0 32px"><img src="../assets/banner-grade-en.jpg" alt="Understand. Test. Verify." width="1536" height="864" style="width:100%;height:auto;border-radius:16px" loading="lazy"></figure><h2>A foundation for getting started</h2><p class="sub">A critical reading and a set of original resources to turn information into practice.</p><div class="grid g3">
+<section id="oque"><div class="wrap"><figure style="margin:0 0 32px"><img src="../assets/../capa/capa.png" alt="Understand. Test. Verify." width="1536" height="864" style="width:100%;height:auto;border-radius:16px" loading="lazy"></figure><h2>A foundation for getting started</h2><p class="sub">A critical reading and a set of original resources to turn information into practice.</p><div class="grid g3">
 <div class="card"><h3>🧭 Understand the fundamentals</h3><p>Model, app, token, context and agent: a glossary to help you understand what each part does.</p></div>
 <div class="card"><h3>🛠️ Run a pilot</h3><p>Define the task, the expected outcome and the review process. Use the templates to start with fictional data.</p></div>
 <div class="card"><h3>📏 Check the outcome</h3><p>Record successes, failures and total time, including corrections. A polished answer is not enough.</p></div>
@@ -149,7 +150,7 @@
 <div class="step"><span class="b">1</span><div><h3>Choose something small and repetitive</h3><p>Example: organizing meeting notes. Record the input, output, time needed manually and who will review it.</p><a href="https://github.com/linnoff88-dev/arckhe-roteiro-ia-pratica/blob/main/recursos/diagnostico-de-processo.md">Open the process assessment (in Portuguese)</a></div></div>
 <div class="step"><span class="b">2</span><div><h3>Specify what a good answer needs to include</h3><p>Provide context, source material, a format and criteria. Ask the assistant to flag missing information.</p><a href="https://github.com/linnoff88-dev/arckhe-roteiro-ia-pratica/blob/main/recursos/prompt-de-trabalho.md">Copy the prompt template (in Portuguese)</a></div></div>
 <div class="step"><span class="b">3</span><div><h3>Test different cases</h3><p>Include typical cases, incomplete data and ambiguous requests. Evaluate failures too.</p><a href="https://github.com/linnoff88-dev/arckhe-roteiro-ia-pratica/blob/main/recursos/avaliacao.csv">Download the evaluation spreadsheet (in Portuguese)</a> · <a href="https://github.com/linnoff88-dev/arckhe-roteiro-ia-pratica/blob/main/recursos/checklist-de-qualidade.md">Review checklist (in Portuguese)</a></div></div>
-<div class="step"><span class="b">4</span><div><h3>Compare the total effort</h3><p>Add up time spent using the tool, reviewing and correcting. To calculate locally, clone the project and run the evaluation tool:</p><pre>git clone https://github.com/linnoff88-dev/roteiro-ia-pratica.git
+<div class="step"><span class="b">4</span><div><h3>Compare the total effort</h3><p>Add up time spent using the tool, reviewing and correcting. To calculate locally, clone the project and run the evaluation tool:</p><pre>git clone https://github.com/linnoff88-dev/arckhe-roteiro-ia-pratica.git
 cd roteiro-ia-pratica
 python3 scripts/avaliar.py recursos/avaliacao.csv</pre><p>The initial spreadsheet is empty: the program reports pending cases without making up a percentage improvement.</p></div></div>
 <div class="step"><span class="b">5</span><div><h3>Decide based on what you observed</h3><p>Adopt, adjust or abandon the pilot. Record your reasons before connecting systems.</p><a href="https://github.com/linnoff88-dev/arckhe-roteiro-ia-pratica/blob/main/recursos/brief-de-piloto.md">Complete the pilot brief (in Portuguese)</a> · <a href="https://github.com/linnoff88-dev/arckhe-roteiro-ia-pratica/blob/main/recursos/piloto-sete-dias.md">Follow the seven-day plan (in Portuguese)</a></div></div>
@@ -159,7 +160,7 @@ python3 scripts/avaliar.py recursos/avaliacao.csv</pre><p>The initial spreadshee
   <div class="wrap">
     <div class="pill">Knowledge</div><div class="pill">Practice</div><div class="pill">Evaluation</div>
     <p style="margin-top:18px">AI in practice · Open educational material ·
-      <a href="https://github.com/linnoff88-dev/roteiro-ia-pratica">linnoff88-dev/roteiro-ia-pratica</a> ·
+      <a href="https://github.com/linnoff88-dev/arckhe-roteiro-ia-pratica">linnoff88-dev/roteiro-ia-pratica</a> ·
       <a href="https://ARCKHÉ AI">ARCKHÉ AI</a></p>
   </div>
 </footer>
