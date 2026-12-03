@@ -5,7 +5,7 @@
 - Telegram: https://t.me/c/2238677701/6105 — MENU 6120, leitura confirmada
 - Portal: commit 3730e97 enviado ao main de NeiMaldaner/portal
 - Busca: 4338dac enviado ao main de linnoff88-dev/ARCKHÉbuscas
-- PRO: 0dd2ede enviado ao main de linnoff88-dev/ARCKHÉpro
+- PRO: 0dd2ede enviado ao main de linnoff88-dev/ARCKHÉ AI
 - Recursos no v3: ZIP enviado, mensagem 1707.
 - Vídeos (21/10/2026, versêo com diagramas animados e imagem de impacto por tópico; explicavideos 2.14.11):
   - 16:9 lives3: https://www.youtube.com/watch?v=dp_MP4qWVZI
