@@ -1,6 +1,6 @@
 # AI in practice: a roadmap
 
-[![AI in Practice Roadmap](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-roteiro-ia-pratica/guia/en/)
+[![AI in Practice Roadmap](https://linnoff88-dev.github.io/arckhe-roteiro-ia-pratica/guia/)](https://linnoff88-dev.github.io/arckhe-roteiro-ia-pratica/guia/en/)
 
 **[Português](README.md) · [English](README.en.md) · [Español](README.es.md)**
 

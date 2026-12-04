@@ -1,6 +1,6 @@
 # IA en la práctica: hoja de ruta
 
-[![Hoja de ruta IA en la práctica](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-roteiro-ia-pratica/guia/es/)
+[![Hoja de ruta IA en la práctica](https://linnoff88-dev.github.io/arckhe-roteiro-ia-pratica/guia/)](https://linnoff88-dev.github.io/arckhe-roteiro-ia-pratica/guia/es/)
 
 **[Português](README.md) · [English](README.en.md) · [Español](README.es.md)**
 
